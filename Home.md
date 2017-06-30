@@ -2,6 +2,8 @@
 
 ## RGB-D Cameras
 
+Please put consumer or cheap cameras at the beginning and professional or very expensive cameras at the end of the list.
+
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Asus Xtion Pro Live** <br> (https://www.asus.com/de/3D-Sensor/Xtion_PRO_LIVE/) <br><br> Sensors: RGB& Depth& Microphone 2 <br> Depth Image Size: VGA (640x480): 30 fps, QVGA (320x240): 60 fps <br> Color Resolution: SXGA (1280x1024) <br> Field of View: 58° H, 45° V, 70° D <br> Distance of Use: Between 0.8m and 3.5m <br> Power consumption: below 2.5W <br> Interfaces: USB2.0/ 3.0 <br> OS: Win 32/64 : XP, Vista, 7, 8, Linux Ubuntu 10.10: X86,32/64 bit, Android(by request) <br> Software development kits(OpenNI SDK bundled), Programming Language: C++/C# (Windows), C++(Linux), JAVA <br> Operation Environment: Indoor <br> Size: 18 x 3.5 x 5 cm | 130 Euro (discontinued) | works well, well supported (rmb) |
@@ -21,11 +23,15 @@
 | **** <br> () <br><br> ... | Euro | |
 
 ## Depth Sensors
+
+Please put consumer or cheap cameras at the beginning and professional or very expensive cameras at the end of the list.
+
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **PMD Pico flexx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | ca. 300 Euro | very small, good quality (rmb) |
 | **PMD Pico maxx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
 | **PMD Pico monstar** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
+| ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Fotonic F-/G-Series** <br> (http://www.fotonic.com/product/fotonic-g-series-2/) <br><br> ... | 990 Euro | very good image quality in direct sunlight (rmb) |
 | **IDS Ensenso N30** <br> (https://de.ids-imaging.com/ensenso-n30.html) <br><br> ... | 6000 Euro | good quality, but slow (0,5 Hz) (rmb) |
 | **Photoneo® PhoXi® 3D scanners** <br> (http://www.photoneo.com/product-showcase/phoxi_3d_scanners/) <br><br> ... | Euro | |
@@ -34,6 +40,9 @@
 
 
 ## Stereo Sensors
+
+Please put consumer or cheap cameras at the beginning and professional or very expensive cameras at the end of the list.
+
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Roboception rc_visard** <br> (http://roboception.com/de/rc_visard/) <br><br> ... | Euro | |
