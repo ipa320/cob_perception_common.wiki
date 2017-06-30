@@ -13,10 +13,10 @@
 
 
 ## Depth Sensors
-| Manufacturer, Name, Homepage | Specifications (link to pdf) | Price | Experiences (who, which, links to sample image) |
-| ---------------------------- | ---------------------------- | ----- | --------------------------------------- |
-| PMD Pico flexx (http://pmdtec.com/picofamily/) | | ca. 300 Euro | very small, good quality (rmb) |
-| PMD Pico maxx (http://pmdtec.com/picofamily/) | | | huge FOV (rmb) |
-| PMD Pico monstar (http://pmdtec.com/picofamily/) | | | huge FOV (rmb) |
-| IDS Ensenso N30 | | 6000 Euro | good quality, but slow (0,5 Hz) (rmb) |
-| Fotonic F-/G-Series (http://www.fotonic.com/product/fotonic-g-series-2/) | | 990 Euro | very good image quality in direct sunlight (rmb) |
+| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
+| ----------------------------------------------------------------- | ----- | ------------------------------------- |
+| **PMD Pico flexx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | ca. 300 Euro | very small, good quality (rmb) |
+| **PMD Pico maxx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | | huge FOV (rmb) |
+| **PMD Pico monstar** <br> (http://pmdtec.com/picofamily/) <br><br> ... | | huge FOV (rmb) |
+| **IDS Ensenso N30** <br> (https://de.ids-imaging.com/ensenso-n30.html) <br><br> ... | 6000 Euro | good quality, but slow (0,5 Hz) (rmb) |
+| **Fotonic F-/G-Series** <br> (http://www.fotonic.com/product/fotonic-g-series-2/) <br><br> ... | 990 Euro | very good image quality in direct sunlight (rmb) |
