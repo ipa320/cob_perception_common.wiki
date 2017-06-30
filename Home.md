@@ -6,20 +6,19 @@
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Asus Xtion Pro Live** <br> (https://www.asus.com/de/3D-Sensor/Xtion_PRO_LIVE/) <br><br> Sensors: RGB& Depth& Microphone 2 <br> Depth Image Size: VGA (640x480): 30 fps, QVGA (320x240): 60 fps <br> Color Resolution: SXGA (1280x1024) <br> Field of View: 58° H, 45° V, 70° D <br> Distance of Use: Between 0.8m and 3.5m <br> Power consumption: below 2.5W <br> Interfaces: USB2.0/ 3.0 <br> OS: Win 32/64 : XP, Vista, 7, 8, Linux Ubuntu 10.10: X86,32/64 bit, Android(by request) <br> Software development kits(OpenNI SDK bundled), Programming Language: C++/C# (Windows), C++(Linux), JAVA <br> Operation Environment: Indoor <br> Size: 18 x 3.5 x 5 cm | 130 Euro (discontinued) | works well, well supported (rmb) |
 | **Asus Xtion 2** <br> (https://www.asus.com/3D-Sensor/Xtion-2/specifications/) <br><br> ... | Euro | |
+| **Microsoft Kinect One** <br> (https://developer.microsoft.com/en-us/windows/kinect/develop) <br><br> ... | Euro | |
 | **Fotonic P60U or Q60U** <br> (http://www.fotonic.com/product/fotonic-p60u-series/) <br><br> ... | 375 or 450 Euro | similar technology as Asus Xtion Pro Live (rmb) |
 | **Softkinetic DepthSense DS 325** <br> (https://www.softkinetic.com/products/depthsensecameras) <br><br> ... | | |
 | **Intel Realsense ZR300** <br> (https://click.intel.com/intelr-realsensetm-development-kit-featuring-the-zr300.html) <br><br> ... | 260 Euro | |
 | **Intel Realsense SR300** <br> (https://ark.intel.com/products/92329/Intel-RealSense-Camera-SR300) <br><br> ... | | |
 | **Intel Realsense LR200** <br> (https://ark.intel.com/products/95558/Intel-RealSense-Camera-LR200) <br><br> ... | | |
 | **Pick-it 3D camera** <br> (https://www.pickit3d.com/product/pick-it-3d-camera) <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
+| **ORBBEC Astra Pro** <br> (https://orbbec3d.com/product-astra-pro/) <br><br> ... | Euro | |
+| **LIPS LIPSedge DL** <br> (http://www.lips-hci.com/products/time-of-flight-camera/) <br><br> ... | Euro | |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
+| **MatrixVision Perception Camera mvBlueSIRIUS** <br> (https://www.matrix-vision.com/perception-cam-wahrnehmungskamera.html) <br><br> ... | Euro | |
 | **StarForm 3D Time-of-Flight Camera** <br> (http://www.odos-imaging.com/product/starform-3d-time-of-flight-camera/) <br><br> ... | Euro | |
-
+| **** <br> () <br><br> ... | Euro | |
 
 ## Depth Sensors
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
@@ -32,12 +31,10 @@
 | **Photoneo® PhoXi® 3D scanners** <br> (http://www.photoneo.com/product-showcase/phoxi_3d_scanners/) <br><br> ... | Euro | |
 | **Scorpio 3D Stinger** <br> (https://scorpion3dstinger.com/) <br><br> ... | Euro | |
 | **** <br> () <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
 
 
 ## Stereo Sensors
+| **Roboception rc_visard** <br> (http://roboception.com/de/rc_visard/) <br><br> ... | Euro | |
 | **Point Grey Bumblebee XB3 1394b** <br> (https://eu.ptgrey.com/bumblebee-xb3-1394b-stereo-vision-camera-systems-2) <br><br> ... | Euro | |
 | **Stereolabs ZED** <br> (https://www.stereolabs.com/) <br><br> ... | Euro | |
-| **** <br> () <br><br> ... | Euro | |
 | **** <br> () <br><br> ... | Euro | |
