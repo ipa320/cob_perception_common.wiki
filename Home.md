@@ -29,7 +29,7 @@ Please put *consumer* or *cheap cameras* at the beginning and *professional* or 
 
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample images) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
-| **PMD Pico flexx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | ca. 300 Euro | very small, good quality (rmb) |
+| **PMD Pico flexx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | ca. 300 Euro | very small, good quality (rmb)<br> good quality for small distances and small objects (like injections) also through plastic packaging (jcl) |
 | **PMD Pico maxx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
 | **PMD Pico monstar** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
