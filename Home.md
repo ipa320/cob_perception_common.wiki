@@ -50,3 +50,7 @@ Please put *consumer* or *cheap cameras* at the beginning and *professional* or 
 | **Point Grey Bumblebee XB3 1394b** <br> (https://eu.ptgrey.com/bumblebee-xb3-1394b-stereo-vision-camera-systems-2) <br><br> ... | Euro | |
 | **Stereolabs ZED** <br> (https://www.stereolabs.com/) <br><br> ... | Euro | |
 | **** <br> () <br><br> ... | Euro | |
+
+## Further Resources
+Also see
+* http://rosindustrial.org/news/2016/1/13/3d-camera-survey
