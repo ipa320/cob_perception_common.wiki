@@ -1,4 +1,6 @@
-RGB-D Cameras
+# General vision team information
+
+## RGB-D Cameras
 
 | Manufacturer, Name | Specifications (link to pdf) | Price | Experiences (who, which) | Links to sample images |
 | ------------------ | ---------------------------- | ----- | ------------------------ | ---------------------- |
