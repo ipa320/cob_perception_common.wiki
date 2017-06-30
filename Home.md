@@ -8,10 +8,10 @@
 | **Asus Xtion 2** <br> (https://www.asus.com/3D-Sensor/Xtion-2/specifications/) <br><br> ... | Euro | |
 | **Microsoft Kinect One** <br> (https://developer.microsoft.com/en-us/windows/kinect/develop) <br><br> ... | Euro | |
 | **Fotonic P60U or Q60U** <br> (http://www.fotonic.com/product/fotonic-p60u-series/) <br><br> ... | 375 or 450 Euro | similar technology as Asus Xtion Pro Live (rmb) |
-| **Softkinetic DepthSense DS 325** <br> (https://www.softkinetic.com/products/depthsensecameras) <br><br> ... | | |
+| **Softkinetic DepthSense DS 325** <br> (https://www.softkinetic.com/products/depthsensecameras) <br><br> ... | Euro | |
 | **Intel Realsense ZR300** <br> (https://click.intel.com/intelr-realsensetm-development-kit-featuring-the-zr300.html) <br><br> ... | 260 Euro | |
-| **Intel Realsense SR300** <br> (https://ark.intel.com/products/92329/Intel-RealSense-Camera-SR300) <br><br> ... | | |
-| **Intel Realsense LR200** <br> (https://ark.intel.com/products/95558/Intel-RealSense-Camera-LR200) <br><br> ... | | |
+| **Intel Realsense SR300** <br> (https://ark.intel.com/products/92329/Intel-RealSense-Camera-SR300) <br><br> ... | Euro | |
+| **Intel Realsense LR200** <br> (https://ark.intel.com/products/95558/Intel-RealSense-Camera-LR200) <br><br> ... | Euro | |
 | **Pick-it 3D camera** <br> (https://www.pickit3d.com/product/pick-it-3d-camera) <br><br> ... | Euro | |
 | **ORBBEC Astra Pro** <br> (https://orbbec3d.com/product-astra-pro/) <br><br> ... | Euro | |
 | **LIPS LIPSedge DL** <br> (http://www.lips-hci.com/products/time-of-flight-camera/) <br><br> ... | Euro | |
@@ -24,8 +24,8 @@
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **PMD Pico flexx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | ca. 300 Euro | very small, good quality (rmb) |
-| **PMD Pico maxx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | | huge FOV (rmb) |
-| **PMD Pico monstar** <br> (http://pmdtec.com/picofamily/) <br><br> ... | | huge FOV (rmb) |
+| **PMD Pico maxx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
+| **PMD Pico monstar** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
 | **Fotonic F-/G-Series** <br> (http://www.fotonic.com/product/fotonic-g-series-2/) <br><br> ... | 990 Euro | very good image quality in direct sunlight (rmb) |
 | **IDS Ensenso N30** <br> (https://de.ids-imaging.com/ensenso-n30.html) <br><br> ... | 6000 Euro | good quality, but slow (0,5 Hz) (rmb) |
 | **Photoneo® PhoXi® 3D scanners** <br> (http://www.photoneo.com/product-showcase/phoxi_3d_scanners/) <br><br> ... | Euro | |
@@ -34,6 +34,8 @@
 
 
 ## Stereo Sensors
+| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
+| ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Roboception rc_visard** <br> (http://roboception.com/de/rc_visard/) <br><br> ... | Euro | |
 | **Point Grey Bumblebee XB3 1394b** <br> (https://eu.ptgrey.com/bumblebee-xb3-1394b-stereo-vision-camera-systems-2) <br><br> ... | Euro | |
 | **Stereolabs ZED** <br> (https://www.stereolabs.com/) <br><br> ... | Euro | |
