@@ -4,7 +4,7 @@
 
 Please put *consumer* or *cheap cameras* at the beginning and *professional* or *expensive* cameras at the end of the list.
 
-| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
+| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample images) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Asus Xtion Pro Live** <br> (https://www.asus.com/de/3D-Sensor/Xtion_PRO_LIVE/) <br><br> Sensors: RGB& Depth& Microphone 2 <br> Depth Image Size: VGA (640x480): 30 fps, QVGA (320x240): 60 fps <br> Color Resolution: SXGA (1280x1024) <br> Field of View: 58° H, 45° V, 70° D <br> Distance of Use: Between 0.8m and 3.5m <br> Power consumption: below 2.5W <br> Interfaces: USB2.0/ 3.0 <br> OS: Win 32/64 : XP, Vista, 7, 8, Linux Ubuntu 10.10: X86,32/64 bit, Android(by request) <br> Software development kits(OpenNI SDK bundled), Programming Language: C++/C# (Windows), C++(Linux), JAVA <br> Operation Environment: Indoor <br> Size: 18 x 3.5 x 5 cm | 130 Euro (discontinued) | works well, well supported (rmb) |
 | **Asus Xtion 2** <br> (https://www.asus.com/3D-Sensor/Xtion-2/specifications/) <br><br> ... | Euro | |
@@ -27,7 +27,7 @@ Please put *consumer* or *cheap cameras* at the beginning and *professional* or 
 
 Please put *consumer* or *cheap cameras* at the beginning and *professional* or *expensive* cameras at the end of the list.
 
-| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
+| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample images) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **PMD Pico flexx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | ca. 300 Euro | very small, good quality (rmb) |
 | **PMD Pico maxx** <br> (http://pmdtec.com/picofamily/) <br><br> ... | Euro | huge FOV (rmb) |
@@ -44,7 +44,7 @@ Please put *consumer* or *cheap cameras* at the beginning and *professional* or 
 
 Please put *consumer* or *cheap cameras* at the beginning and *professional* or *expensive* cameras at the end of the list.
 
-| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
+| Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample images) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Roboception rc_visard** <br> (http://roboception.com/de/rc_visard/) <br><br> ... | Euro | |
 | **Point Grey Bumblebee XB3 1394b** <br> (https://eu.ptgrey.com/bumblebee-xb3-1394b-stereo-vision-camera-systems-2) <br><br> ... | Euro | |
