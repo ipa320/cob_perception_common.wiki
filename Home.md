@@ -2,7 +2,7 @@
 
 ## RGB-D Cameras
 
-Please put consumer or cheap cameras at the beginning and professional or very expensive cameras at the end of the list.
+Please put *consumer* or *cheap cameras* at the beginning and *professional* or *expensive* cameras at the end of the list.
 
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
@@ -22,9 +22,10 @@ Please put consumer or cheap cameras at the beginning and professional or very e
 | **StarForm 3D Time-of-Flight Camera** <br> (http://www.odos-imaging.com/product/starform-3d-time-of-flight-camera/) <br><br> ... | Euro | |
 | **** <br> () <br><br> ... | Euro | |
 
+
 ## Depth Sensors
 
-Please put consumer or cheap cameras at the beginning and professional or very expensive cameras at the end of the list.
+Please put *consumer* or *cheap cameras* at the beginning and *professional* or *expensive* cameras at the end of the list.
 
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
@@ -41,7 +42,7 @@ Please put consumer or cheap cameras at the beginning and professional or very e
 
 ## Stereo Sensors
 
-Please put consumer or cheap cameras at the beginning and professional or very expensive cameras at the end of the list.
+Please put *consumer* or *cheap cameras* at the beginning and *professional* or *expensive* cameras at the end of the list.
 
 | Manufacturer, Name, Homepage <br> Specifications (or link to pdf) | Price | Experiences (who, which, links to sample image) |
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
