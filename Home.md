@@ -48,7 +48,7 @@ Please put *consumer* or *cheap cameras* at the beginning and *professional* or 
 | ----------------------------------------------------------------- | ----- | ------------------------------------- |
 | **Roboception rc_visard** <br> (http://roboception.com/de/rc_visard/) <br><br> ... | Euro | |
 | **Point Grey Bumblebee XB3 1394b** <br> (https://eu.ptgrey.com/bumblebee-xb3-1394b-stereo-vision-camera-systems-2) <br><br> ... | Euro | |
-| **Stereolabs ZED** <br> (https://www.stereolabs.com/) <br><br> ... | Euro | |
+| **Stereolabs ZED** <br> (https://www.stereolabs.com/) <br><br> Size: 17.5 x 3.0 x 3.3 cm <br> Stereo baseline: 120 mm (4.7") <br> Field of View: 96° H 54° V <br> Range: 0.5 m - 20 m <br> Depth format: 32 bit <br> Video: 2.2K : 15 fps, 1080p :30 fps, 720p 60 fps <br> ROS integration: Yes | 450 USD | | |
 | **** <br> () <br><br> ... | Euro | |
 
 ## Further Resources
