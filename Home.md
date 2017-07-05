@@ -54,3 +54,4 @@ Please put *consumer* or *cheap cameras* at the beginning and *professional* or 
 ## Further Resources
 Also see
 * http://rosindustrial.org/news/2016/1/13/3d-camera-survey
+* http://www.ti.com/lit/wp/sloa190b/sloa190b.pdf
